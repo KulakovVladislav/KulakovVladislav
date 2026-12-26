@@ -11,9 +11,7 @@ Self-taught Python developer from Bishkek, Kyrgyzstan (UTC+6), learning backend 
 
 **[notes-api](https://github.com/KulakovVladislav/notes-api)**, the project I learn on: a notes service that will grow full-text and semantic search. I type every line of it by hand. It is at an early stage.
 
-### How I work with AI
-
-I use AI tools every day and say where. The hackathon projects were built together with AI agents: they write code fast, my job is the idea, the decisions and the checks. notes-api is the opposite: no AI-written code, so that I understand every line.
+I use AI tools in hackathon projects and write notes-api by hand.
 
 ### Looking for
 
